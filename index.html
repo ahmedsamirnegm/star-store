@@ -21,6 +21,7 @@ h2 { font-size:18px; margin:6px 0 14px; }
 @media (min-width:560px) { .grid { grid-template-columns:1fr 1fr; } }
 .card { border:1px solid #e6e8ef; border-radius:16px; overflow:hidden; background:#fff; display:flex; flex-direction:column; }
 .card img { width:100%; aspect-ratio:3/4; object-fit:cover; background:var(--soft); }
+.card.tall img { aspect-ratio:4/5; object-fit:contain; }
 .body { padding:12px 14px 16px; display:flex; flex-direction:column; gap:6px; }
 .body h3 { font-size:15.5px; margin:0; }
 .note { margin:0; font-size:13px; color:#5a6478; }
@@ -44,7 +45,7 @@ footer { text-align:center; font-size:13px; color:#6b7488; padding:18px 14px 30p
   <h2>المنتجات المتاحة</h2>
   <div class="grid">
     <article class="card">
-      <img src="p1-clean.jpg" alt="طقم رجالي 3 قطع — جاكيت كابيشو مبطن فرو + تيشيرت + بنطلون" loading="lazy">
+      <img class="tall" src="p1-clean.jpg" alt="طقم رجالي 3 قطع — جاكيت كابيشو مبطن فرو + تيشيرت + بنطلون" loading="lazy">
       <div class="body">
         <h3>طقم رجالي 3 قطع — جاكيت كابيشو مبطن فرو + تيشيرت + بنطلون</h3>
         <p class="note">دافي للشتا، ميلتون مبطن من جوه</p>
